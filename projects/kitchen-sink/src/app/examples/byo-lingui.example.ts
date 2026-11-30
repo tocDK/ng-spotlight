@@ -27,23 +27,24 @@ export const byoLinguiProviders = [
   // The factory form runs in an injection context, so the texts can be LinguiService signals.
   provideSpotlight(() => {
     const lingui = inject(LinguiService);
-    const t = (key: string, message: string) => lingui.t$({ id: `spotlight.${key}`, message });
+    // A local helper, not the Lingui `t` macro: it prefixes the id with `spotlight.`.
+    const spotlightText = (key: string, message: string) => lingui.t$({ id: `spotlight.${key}`, message });
     return {
       isolated: true,
       hotkeys: [],
       recent: { storage: localStorageRecent('example-byo-lingui') },
       sources: demoSources(),
       texts: {
-        placeholder: t('placeholder', 'Search…'),
-        all: t('all', 'All'),
-        recent: t('recent', 'Recent'),
-        noResults: t('noResults', 'No results'),
-        loading: t('loading', 'Loading…'),
-        error: t('error', 'Something went wrong'),
-        retry: t('retry', 'Retry'),
-        hintNavigate: t('hintNavigate', 'to navigate'),
-        hintOpen: t('hintOpen', 'to open'),
-        hintClose: t('hintClose', 'to close'),
+        placeholder: spotlightText('placeholder', 'Search…'),
+        all: spotlightText('all', 'All'),
+        recent: spotlightText('recent', 'Recent'),
+        noResults: spotlightText('noResults', 'No results'),
+        loading: spotlightText('loading', 'Loading…'),
+        error: spotlightText('error', 'Something went wrong'),
+        retry: spotlightText('retry', 'Retry'),
+        hintNavigate: spotlightText('hintNavigate', 'to navigate'),
+        hintOpen: spotlightText('hintOpen', 'to open'),
+        hintClose: spotlightText('hintClose', 'to close'),
         resultsAnnouncement: (count) => {
           lingui.locale(); // read the locale signal so the announcement follows a switch
           const word = count === 1 ? lingui.t({ id: 'spotlight.result', message: 'result' }) : lingui.t({ id: 'spotlight.results', message: 'results' });
