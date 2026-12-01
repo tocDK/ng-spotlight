@@ -31,5 +31,6 @@ function escapeRegExp(text) {
 
 /** True when `name` appears in `text` as a whole identifier (not as a prefix/suffix of another one). */
 export function mentions(text, name) {
+  // nosemgrep: detect-non-literal-regexp -- `name` is escaped by escapeRegExp, so it matches literally (no ReDoS).
   return new RegExp('(?<![\\w$])' + escapeRegExp(name) + '(?![\\w$])').test(text);
 }

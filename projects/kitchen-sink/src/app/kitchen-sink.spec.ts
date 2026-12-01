@@ -72,6 +72,7 @@ describe('kitchen sink', () => {
     fixture.componentRef.setInput('title', key);
     await fixture.whenStable();
     const host = fixture.debugElement.query(By.directive(SpotlightHost));
+    // nosemgrep: html-in-template-string -- an assertion message, never rendered as HTML.
     expect(host, `${key} renders <spotlight-host>`).not.toBeNull();
     const svc = host.injector.get(SpotlightService);
     expect(svc).not.toBe(TestBed.inject(SpotlightService));

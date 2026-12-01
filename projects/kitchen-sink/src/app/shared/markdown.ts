@@ -28,6 +28,7 @@ export class Markdown {
 function highlight(html: string): string {
   return html.replace(/<code class="language-([a-z0-9-]+)">([\s\S]*?)<\/code>/g, (_match, lang: string, code: string) => {
     const grammar = Prism.languages[lang];
+    // nosemgrep: html-in-template-string -- `code` is marked's already-escaped output and `lang` is [a-z0-9-]+.
     if (!grammar) return `<code class="language-${lang}">${code}</code>`;
     const decoded = code
       .replace(/&lt;/g, '<')
@@ -35,6 +36,7 @@ function highlight(html: string): string {
       .replace(/&quot;/g, '"')
       .replace(/&#39;/g, "'")
       .replace(/&amp;/g, '&');
+    // nosemgrep: html-in-template-string -- Prism.highlight escapes its input; `lang` is [a-z0-9-]+.
     return `<code class="language-${lang}">${Prism.highlight(decoded, grammar, lang)}</code>`;
   });
 }

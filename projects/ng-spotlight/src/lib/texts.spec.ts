@@ -12,6 +12,7 @@ describe('resolveTexts', () => {
 
   it('falls back to the English defaults for every key', () => {
     const texts = resolveTexts(undefined, injector);
+    // nosemgrep: unsafe-dynamic-method -- keys come from the SPOTLIGHT_TEXT_KEYS constant, not user input.
     for (const key of SPOTLIGHT_TEXT_KEYS) expect(texts[key]()).toBe(DEFAULT_SPOTLIGHT_TEXTS[key]);
     expect(texts.placeholder()).toBe('Search…');
     expect(texts.resultsAnnouncement(0)).toBe('No results');
