@@ -74,5 +74,9 @@
     "typescript-eslint": "^8.60.0",
     "vitest": "^4.1.11",
     "zone.js": "^0.15.1"
+  },
+  "overrides": {
+    "glob@^13.0.0": "^14.0.7",
+    "minimatch@^10.0.0": "^11.0.10"
   }
 }
