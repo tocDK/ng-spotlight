@@ -43,6 +43,13 @@ npm install
 Pin every action to a full commit SHA with a version comment, set `persist-credentials: false` on checkout, grant
 permissions per job only, and pass values into `run:` through `env:`. `npm run check:workflows` enforces this.
 
+## Dependencies
+
+`npm audit` must report no known vulnerabilities; CI fails on a high or critical one (`npm audit --audit-level=high`).
+Dependabot opens one grouped PR a week for npm and one for GitHub Actions (`.github/dependabot.yml`). It leaves out
+Angular, PrimeNG and TypeScript majors: the library's major follows Angular's, so a new Angular major is a release of
+its own. Prefer upgrading the package that pulls in a vulnerable dependency over an `overrides` entry.
+
 ## Releasing (operator only)
 
 Publishing happens only when the operator pushes a version tag.
@@ -52,7 +59,7 @@ One-time setup (done 2026-11-02 unless marked):
    - npm only lets you add a trusted publisher to a package that already exists on the registry (it has no
      "pending publisher"). So the **first** publish of `@tocdk-oss/ng-spotlight` is done once by hand (still to do):
      build and pack locally (`npm ci && npm run build:lib && cd dist/ng-spotlight && npm pack`), then
-     `npm login` and `npm publish ./tocdk-oss-ng-spotlight-21.0.0.tgz --access public` (or use a one-off granular
+     `npm login` and `npm publish ./tocdk-oss-ng-spotlight-22.0.0.tgz --access public` (or use a one-off granular
      token and revoke it afterwards).
    - Then on npmjs.com → the package → Settings → Trusted publishing → GitHub Actions: owner `tocDK`, repository
      `ng-spotlight`, workflow `release.yml`, environment `npm`. Optionally set "Require two-factor authentication

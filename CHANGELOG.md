@@ -7,6 +7,21 @@ minor and patch follow [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [22.0.0] - unreleased
+
+### Changed
+- **Breaking:** the peer dependencies are now Angular 22 (`@angular/cdk`, `@angular/common`, `@angular/core`,
+  `@angular/router` `^22.0.0`) and, for the PrimeNG adapter, `primeng` `^22.0.0`. Stay on `21.x` for Angular 21.
+  The public API is unchanged (the `api/` snapshots differ only in the quote style TypeScript 6 prints).
+- The PrimeNG adapter's chip sets its active class with a class binding: PrimeNG 22 removed `styleClass` from
+  `p-chip`. The rendered markup and the `sp-primeng-chip-active` class are the same.
+- Toolchain: Angular 22.3, TypeScript 6.0, ng-packagr 22, vitest 5, jsdom 31, ESLint 10, angular-eslint 22.
+  `npm audit` reports no known vulnerabilities, without `overrides`.
+- PrimeNG 22 checks for a PrimeUI license key at runtime and shows an "Invalid PrimeUI License" notice without
+  one (PrimeNG 21 had no such check). Apps that use the PrimeNG adapter pass their key with
+  `providePrimeNG({ license })`; ng-spotlight itself does not need or ship one.
+- Development needs Node `^22.22.3`, `^24.15.0` or `>=26` (the Angular 22 CLI's range).
+
 ## [21.1.0] - 2026-11-27
 
 ### Added

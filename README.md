@@ -3,7 +3,7 @@
 [![CI](https://github.com/tocDK/ng-spotlight/actions/workflows/ci.yml/badge.svg)](https://github.com/tocDK/ng-spotlight/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@tocdk-oss/ng-spotlight.svg)](https://www.npmjs.com/package/@tocdk-oss/ng-spotlight)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Angular 21](https://img.shields.io/badge/angular-21-dd0031.svg)](https://angular.dev/)
+[![Angular 22](https://img.shields.io/badge/angular-22-dd0031.svg)](https://angular.dev/)
 
 **A keyboard-first spotlight / command palette for Angular.**
 Press <kbd>Ctrl</kbd>+<kbd>Space</kbd> (or <kbd>⌘</kbd>/<kbd>Ctrl</kbd>+<kbd>K</kbd>), type, and jump straight to a page, a record or a command.
@@ -54,7 +54,7 @@ npm i @tocdk-oss/ng-spotlight
 ```
 
 Peer dependencies: `@angular/core`, `@angular/common`, `@angular/router`, `@angular/cdk` and `rxjs`. Versions follow
-Angular majors: `21.x` supports Angular 21. For the PrimeNG adapter you also need `primeng` 21 (optional peer).
+Angular majors: `22.x` supports Angular 22 (`21.x` supports Angular 21). For the PrimeNG adapter you also need `primeng` 22 (optional peer).
 
 ## Three-line setup
 
@@ -184,7 +184,7 @@ The whole public API, with every member, is snapshotted in [`api/ng-spotlight.ap
 | `@tocdk-oss/ng-spotlight` | Headless core (Angular + CDK only) |
 | `@tocdk-oss/ng-spotlight/primeng` | PrimeNG adapter (optional peer dependency) |
 
-Versions follow Angular majors: `21.x` is for Angular 21.
+Versions follow Angular majors: `22.x` is for Angular 22, `21.x` for Angular 21.
 
 ## Kitchen sink
 

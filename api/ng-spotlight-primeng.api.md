@@ -9,27 +9,27 @@ function provideSpotlightPrimeNG(): EnvironmentProviders;
 const SPOTLIGHT_PRIMENG_RENDERER: SpotlightRenderer;
 
 class SpotlightPrimeNgBadge {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightBadgeContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightBadgeContext>;
   // @component selector="spotlight-primeng-badge" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightPrimeNgChip {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightChipContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightChipContext>;
   // @component selector="spotlight-primeng-chip" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightPrimeNgGroupHeader {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightGroupHeaderContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightGroupHeaderContext>;
   // @component selector="spotlight-primeng-group-header" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightPrimeNgInput {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightInputContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightInputContext>;
   // @component selector="spotlight-primeng-input" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightPrimeNgRow {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightRowContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightRowContext>;
   // @component selector="spotlight-primeng-row" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
