@@ -1,6 +1,6 @@
 {
   "name": "@tocdk-oss/ng-spotlight",
-  "version": "21.1.0",
+  "version": "22.0.0",
   "description": "Keyboard-first spotlight / command palette for Angular: headless core plus a PrimeNG adapter.",
   "license": "MIT",
   "author": "Thomas Christensen (tocDK)",
@@ -12,11 +12,11 @@
   "bugs": "https://github.com/tocDK/ng-spotlight/issues",
   "keywords": ["angular", "command-palette", "spotlight", "quick-search", "cmdk", "primeng", "a11y"],
   "peerDependencies": {
-    "@angular/cdk": "^21.0.0",
-    "@angular/common": "^21.0.0",
-    "@angular/core": "^21.0.0",
-    "@angular/router": "^21.0.0",
-    "primeng": "^21.0.0",
+    "@angular/cdk": "^22.0.0",
+    "@angular/common": "^22.0.0",
+    "@angular/core": "^22.0.0",
+    "@angular/router": "^22.0.0",
+    "primeng": "^22.0.0",
     "rxjs": "^7.8.0"
   },
   "peerDependenciesMeta": {

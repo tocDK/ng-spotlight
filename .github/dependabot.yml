@@ -1,0 +1,32 @@
+# Dependency updates, grouped into one weekly PR per ecosystem.
+# Angular, PrimeNG and TypeScript majors are left out: the library's major follows Angular's, so moving
+# to a new Angular major (and the TypeScript range it requires) is a deliberate release, not a bot PR.
+# Security updates are not affected by these ignores: Dependabot still opens them when an advisory needs one.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      npm-dependencies:
+        patterns: ['*']
+    ignore:
+      - dependency-name: '@angular/*'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'primeng'
+        update-types: ['version-update:semver-major']
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
+      # @types/node follows the Node major in .nvmrc.
+      - dependency-name: '@types/node'
+        update-types: ['version-update:semver-major']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      github-actions:
+        patterns: ['*']

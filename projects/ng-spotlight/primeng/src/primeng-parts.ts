@@ -104,7 +104,7 @@ export class SpotlightPrimeNgInput {
   host: PART_HOST,
   imports: [Chip],
   changeDetection: ChangeDetectionStrategy.OnPush,
-  template: `<span aria-hidden="true"><p-chip [label]="ctx().label" [styleClass]="ctx().active ? 'sp-primeng-chip-active' : ''" /></span>`,
+  template: `<span aria-hidden="true"><p-chip [label]="ctx().label" [class.sp-primeng-chip-active]="ctx().active" /></span>`,
 })
 export class SpotlightPrimeNgChip {
   readonly ctx = input.required<SpotlightChipContext>();

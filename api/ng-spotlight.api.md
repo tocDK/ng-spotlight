@@ -62,27 +62,27 @@ interface SpotlightContext {
 }
 
 class SpotlightDefaultBadge {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightBadgeContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightBadgeContext>;
   // @component selector="spotlight-default-badge" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightDefaultChip {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightChipContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightChipContext>;
   // @component selector="spotlight-default-chip" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightDefaultGroupHeader {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightGroupHeaderContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightGroupHeaderContext>;
   // @component selector="spotlight-default-group-header" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightDefaultInput {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightInputContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightInputContext>;
   // @component selector="spotlight-default-input" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
 class SpotlightDefaultRow {
-  readonly ctx: import('@angular/core').InputSignal<SpotlightRowContext>;
+  readonly ctx: import("@angular/core").InputSignal<SpotlightRowContext>;
   // @component selector="spotlight-default-row" exportAs=never inputs={ "ctx": { "alias": "ctx"; "required": true; "isSignal": true; }; } outputs={}
 }
 
@@ -159,7 +159,7 @@ interface SpotlightItem {
 type SpotlightItemInput = Omit<SpotlightItem, 'group'> & { group?: string; };
 
 class SpotlightItemTemplate {
-  readonly spotlightItem: import('@angular/core').InputSignal<string>;
+  readonly spotlightItem: import("@angular/core").InputSignal<string>;
   static ngTemplateContextGuard(_dir: SpotlightItemTemplate, _ctx: unknown): _ctx is SpotlightItemTemplateContext;
   // @directive selector="[spotlightItem]" exportAs=never inputs={ "spotlightItem": { "alias": "spotlightItem"; "required": false; "isSignal": true; }; } outputs={}
 }
@@ -227,7 +227,7 @@ interface SpotlightRowContext {
 }
 
 class SpotlightService {
-  readonly isOpen: import('@angular/core').Signal<boolean>;
+  readonly isOpen: import("@angular/core").Signal<boolean>;
   readonly selected: Observable<SpotlightItem>;
   constructor();
   open(query?: string): void;
@@ -267,7 +267,7 @@ interface SpotlightTexts {
 type SpotlightTextValue = string | Signal<string> | Observable<string>;
 
 class SpotlightTrigger {
-  readonly spotlightTrigger: import('@angular/core').InputSignal<string>;
+  readonly spotlightTrigger: import("@angular/core").InputSignal<string>;
   // @directive selector="[spotlightTrigger]" exportAs=never inputs={ "spotlightTrigger": { "alias": "spotlightTrigger"; "required": false; "isSignal": true; }; } outputs={}
 }
 
